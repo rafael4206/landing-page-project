@@ -4,6 +4,9 @@ body{
     padding: 0;
 
 }
+header a, footer a{
+    text-decoration: none;
+}
 .top{
     padding:0px 20px 0px 20px;
 }
@@ -16,6 +19,13 @@ body{
 .dark{
     color:black
 }
+.info-header{
+    font-size:36px;
+    display: flex;
+    justify-content: center;
+    color:#1f2937;
+    padding: 20px 0px;
+}
 footer{
     display: flex;
     justify-content: center;
@@ -27,6 +37,9 @@ footer{
     color:white;
     background-color: #3882f6;
     padding:5px 10px;
+    border-style: solid;
+    font-size: 20px;
+    margin-top: 10px;
 }
 .c1, header{
     display: flex;
@@ -53,7 +66,8 @@ header{
 
 .button1 {
     display: block;
-    width:80px;
+    width:130px;
+    
 }
 header,.c1,footer{
     background-color: #1f2937;
@@ -63,13 +77,105 @@ a{
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     font-size: 18px;
     color: #f9faf8
-};
+}
 
 .c2{
+
     display: flex;
     flex-direction: column;
-};
+}
 .picboxes{
+    border-radius: 8px;
+    display: flex;
+    flex-direction: row;
+    gap:30px;
+    justify-content: center;
+    flex:1;
+    padding-bottom: 80px;
+}
+.box1,.box2,.box3,.box4{
     display: flex;
     flex-direction: column;
-};
+    align-items: center;
+    
+    
+}
+.c2 img{
+    border-radius: 8px;
+    
+    outline: 2px solid;
+    outline-color: rgb(26, 137, 255);
+}
+.picboxes a{
+    flex-wrap: wrap;
+    max-width: 200px;
+    text-align: center;
+
+}
+.c3{
+    display: flex;
+    flex-direction: column;
+    background-color: #e5e7eb;
+    align-items: center;
+    padding:100px 0;
+}
+.quote-text{
+    color:#1f2937;
+    font-style: italic;
+}
+.author{
+    color: #1f2937 ;
+    font-weight: bold;
+    
+}
+.quote-author{
+    display: flex;
+    padding-left: 300px;
+    
+}
+.c4-container{
+    display: flex;
+    justify-content: center;
+}
+.c4-container2{
+    display: flex;
+    justify-content: center;
+    padding:50px;
+    background-color:#3882f6;
+    width: 800px;
+    margin:90px;
+    border-radius: 8px;
+}
+.c4-left{
+    display: flex;
+    flex-direction: column;
+}
+.c4-right{
+    padding-left: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+
+}
+.button2{
+    font-size: 20px;
+    border-color: white; 
+    border-style: solid;
+    color: white;
+    background-color:#3882f6;
+    border-radius: 8px;
+    padding:5px 30px;
+}
+.white{
+    color: white;
+}
+.bold{
+    font-weight: 600;
+}
+.bigger{
+    font-size: 25px;
+}
+.thin{
+    font-weight: 400;
+}
